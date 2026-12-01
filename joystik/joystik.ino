@@ -6,7 +6,7 @@
 
 static const uint8_t rowPins[4] = {4, 1, 12, 13};
 static const uint8_t columnPins[3] = {5, 6, 7};
-static const uint8_t extraButtonPins[4] = {11, 10, 9, 8};
+static const uint8_t extraButtonPins[4] = {10, 11, 9, 8};
 static const uint8_t analogPins[4] = {A2, A3, A1, A0};
 static const char matrix[4][3] = {
     {'2', 'r', '-'}, {'4', 'l', '5'}, {'6', 'd', '1'}, {'3', 'u', '-'}
